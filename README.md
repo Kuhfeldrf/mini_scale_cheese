@@ -2,7 +2,7 @@
 
 Processed peptide abundance tables, normalized abundance matrices, and supplementary data files referenced in this study are available in this repository:
 
-**https://github.com/Kuhfeldrf/mini_scale_cheese**
+**https://github.com/mbpdb/mini_scale_cheese**
 
 Peptidomic preprocessing, group definitions, and correlation analyses were performed with **Peptiline** (see manuscript reference [10]). JSON group-definition files used in Peptiline are in `peptiline_config/`.
 
