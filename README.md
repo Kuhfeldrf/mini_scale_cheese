@@ -18,7 +18,7 @@ Comparisons of bitter peptide abundance between **CEP+** and **CEP−** samples 
 
 | Path | Contents |
 |------|----------|
-| `notebooks/` | Analysis notebooks (run with working directory = repository root, or open from this folder; paths are relative to `notebooks/`). |
+| `notebooks/` | Analysis notebooks (open from this folder in Jupyter so the working directory is `notebooks/`; file paths in code use `../data/processed` and `../publication/figures_and_tables`). |
 | `notebooks/bitter_peptide_dendrogram_heatmap_CEP_status.ipynb` | Hierarchical clustering heatmap for bitter peptides by CEP status (Z-score normalized). |
 | `notebooks/peptidomic_tables_bitter_peptide_CEP_supplemental_correlations.ipynb` | Merged abundance table processing, bitter-peptide / CEP workflows, and import of Peptiline Pearson correlation exports for supplemental tables. |
 | `data/processed/` | Processed CSV tables, strain metadata, and reference FASTA used in the notebooks. |
