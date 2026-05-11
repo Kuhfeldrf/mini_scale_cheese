@@ -1,0 +1,37 @@
+Name	Strain	CEP
+E25RED1	lactis 	-
+E16MR2	lactis 	-
+E16M11	lactis 	-
+E16M13	lactis 	-
+E16MR1	lactis 	-
+A16RED2	lactis	+
+A25M13	lactis	+
+E16M12	lactis	-
+E24M12	lactis	-
+E14ST1	lactis	-
+E24M11	lactis	-
+RAAS	lactis	+
+RAS3	lactis	+
+RBM1	lactis	+
+481	Streptococcus 	-
+745	Streptococcus 	-
+A24MR5	cremoris	+
+B24ST3	cremoris	+
+61	cremoris	+
+64	cremoris	-
+74	cremoris	+
+860	cremoris	+
+ATCC	cremoris	-
+A25MR3	cremoris	-
+A24MR1	cremoris	+
+RBS2	lactis 	+
+RAM6	lactis 	-
+RBM6	lactis 	+
+11	Streptococcus sanguinis	-
+ALPD	Mixed	
+CHN	Mixed	
+		
+		
+		
+		
+		
